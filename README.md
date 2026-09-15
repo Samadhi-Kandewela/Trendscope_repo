@@ -12,7 +12,7 @@ TrendScope Backend is the API and machine learning engine for a YouTube trend pr
 - PostgreSQL database integration
 
 ## Tech Stack
-Python, Flask, PostgreSQL, SQLAlchemy, scikit-learn, Pandas, NumPy, TF-IDF, K-Means, Random Forest
+Python, FastAPI, PostgreSQL, SQLAlchemy, scikit-learn, Pandas, NumPy, TF-IDF, K-Means, Random Forest
 
 ## Project Structure
 ```text
